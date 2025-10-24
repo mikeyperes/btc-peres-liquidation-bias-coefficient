@@ -5,6 +5,7 @@ Measures how Bitcoin price action interacts with leveraged liquidation zones to 
 
 ## Description
 The **Peres BTC Liquidation Bias Coefficient (PBLBC)** quantifies the directional bias of Bitcoin price movements relative to the distribution of leveraged liquidation clusters.  
+
 It measures how price action aligns or diverges from regions of high liquidation density — exposing **manipulation tendencies**, **liquidity sweeps**, and **contrarian market behavior**.
 
 This repository provides tools and models for computing and visualizing the coefficient using live or historical BTC liquidation map data.
